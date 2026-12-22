@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PLACEHOLDER DOMAIN: replace https://your-domain.example with the production domain (see README).
+Sitemap: https://your-domain.example/sitemap.xml
